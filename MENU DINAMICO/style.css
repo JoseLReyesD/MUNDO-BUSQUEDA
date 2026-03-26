@@ -1,0 +1,33 @@
+/* Estilos para el Menú de Aplicaciones */
+.app-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+    border-radius: 12px;
+    transition: background-color 0.2s;
+    font-size: 11px;
+}
+
+.app-item:hover {
+    background-color: #f8fbff;
+}
+
+/* Colores de los Iconos */
+.app-icon-blue, .app-icon-red, .app-icon-green, .app-icon-yellow {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+}
+
+.app-icon-blue { background-color: #4285f4; }
+.app-icon-red { background-color: #ea4335; }
+.app-icon-green { background-color: #34a853; }
+.app-icon-yellow { background-color: #fbbc05; }
+
+/* Efecto Focus en la barra de búsqueda */
+.search-box-container:focus-within {
+    border-color: transparent;
+    background-color: white;
+}
